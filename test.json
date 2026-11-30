@@ -1,25 +1,26 @@
 {
   "dateien": {
     "darwin-amd64": {
-      "url": "3.14.9/srental3-darwin-amd64",
-      "sha256": "274de39338d8c8f3e3c674c724b8f377023b893e35a76dbfb7d8b315ca349724",
-      "groesse": 11943104
+      "url": "3.15.0/srental3-darwin-amd64",
+      "sha256": "3ffe5ed5c8eb6a770af796015e66ca29b7e9f37ec9eb841076307061249f74e4",
+      "groesse": 11951360
     },
     "darwin-arm64": {
-      "url": "3.14.9/srental3-darwin-arm64",
-      "sha256": "133623bc896e5e2e66c40958fc8690c28fb4b1f3ba62109ae66d08a2abb98871",
-      "groesse": 11305634
+      "url": "3.15.0/srental3-darwin-arm64",
+      "sha256": "970d26d294142dc2f65e8466f336030ecd1ea2e69e38c7e6a1eec4852f9c8a31",
+      "groesse": 11322194
     },
     "windows-amd64": {
-      "url": "3.14.9/srental3-windows-amd64.exe",
-      "sha256": "cdd021f5da1e51f75ee3dbf9a64b3b21d88aa4e00d3aa2965fbee7bad3478449",
-      "groesse": 12069888
+      "url": "3.15.0/srental3-windows-amd64.exe",
+      "sha256": "81e98be077ae6f003ef09a3a8ec1eb151643e6dee2b9206aaa52f7f1bcfeef3e",
+      "groesse": 12077056
     }
   },
-  "datum": "2026-10-29",
+  "datum": "2026-11-30",
   "kanal": "test",
   "neu": [
-    "Rechnungen: Rabatt in % oder CHF"
+    "Lizenz-Seite übersichtlicher, «Lizenz kaufen»",
+    "Einheit «h» und «Std.» zusammengelegt"
   ],
-  "version": "3.14.9"
+  "version": "3.15.0"
 }
