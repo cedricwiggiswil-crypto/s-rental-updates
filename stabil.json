@@ -1,28 +1,27 @@
 {
   "dateien": {
     "darwin-amd64": {
-      "url": "3.15.0/srental3-darwin-amd64",
-      "sha256": "3ffe5ed5c8eb6a770af796015e66ca29b7e9f37ec9eb841076307061249f74e4",
-      "groesse": 11951360
+      "url": "3.15.4/srental3-darwin-amd64",
+      "sha256": "c22c161894e484e92c781684ee3bf667d84cefc8224f82ce7b94a57b538ab432",
+      "groesse": 12047216
     },
     "darwin-arm64": {
-      "url": "3.15.0/srental3-darwin-arm64",
-      "sha256": "970d26d294142dc2f65e8466f336030ecd1ea2e69e38c7e6a1eec4852f9c8a31",
-      "groesse": 11322194
+      "url": "3.15.4/srental3-darwin-arm64",
+      "sha256": "026b29db2b27f7785e00dd4e336053f01b2ad5d92aa939e08810ff0667ff4937",
+      "groesse": 11406434
     },
     "windows-amd64": {
-      "url": "3.15.0/srental3-windows-amd64.exe",
-      "sha256": "81e98be077ae6f003ef09a3a8ec1eb151643e6dee2b9206aaa52f7f1bcfeef3e",
-      "groesse": 12077056
+      "url": "3.15.4/srental3-windows-amd64.exe",
+      "sha256": "acfff82d8dbb931c8f48fa0808fb6687991a1d8a62d2d00ef6bb92a8ba6eebfc",
+      "groesse": 12174848
     }
   },
-  "datum": "2026-11-30",
+  "datum": "2026-12-06",
   "kanal": "stabil",
   "neu": [
-    "Rechnungen: Rabatt in % oder CHF",
-    "QR-Aufkleber: Post-it-Grösse, «Namen eingeben», nichts mehr abgeschnitten",
-    "Lizenz-Seite übersichtlicher, «Lizenz kaufen»",
-    "Einheit «h» und «Std.» zusammengelegt"
+    "Rechnungen: Zahlungen aus dem E-Banking besser erkannt",
+    "Rechnung: Arbeitsrapporte hinzufügen und separat drucken",
+    "Kunden: Briefkopf selber eingeben"
   ],
-  "version": "3.15.0"
+  "version": "3.15.4"
 }
