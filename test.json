@@ -1,25 +1,25 @@
 {
   "dateien": {
     "darwin-amd64": {
-      "url": "3.15.3/srental3-darwin-amd64",
-      "sha256": "d153e343cdb13acde126768c7362404e902635e9bd7fb1f0cf5902ff95a43a5c",
-      "groesse": 12043120
+      "url": "3.15.4/srental3-darwin-amd64",
+      "sha256": "c22c161894e484e92c781684ee3bf667d84cefc8224f82ce7b94a57b538ab432",
+      "groesse": 12047216
     },
     "darwin-arm64": {
-      "url": "3.15.3/srental3-darwin-arm64",
-      "sha256": "0b4b0c108a9ed22932352c8794972befd39bb821ab7541eedd128bc2e8f39ccc",
+      "url": "3.15.4/srental3-darwin-arm64",
+      "sha256": "026b29db2b27f7785e00dd4e336053f01b2ad5d92aa939e08810ff0667ff4937",
       "groesse": 11406434
     },
     "windows-amd64": {
-      "url": "3.15.3/srental3-windows-amd64.exe",
-      "sha256": "1f29cba464ab1c7562e0e04e464d084faa2eb95b15f367f416dcf4cbe1d5f904",
-      "groesse": 12170752
+      "url": "3.15.4/srental3-windows-amd64.exe",
+      "sha256": "acfff82d8dbb931c8f48fa0808fb6687991a1d8a62d2d00ef6bb92a8ba6eebfc",
+      "groesse": 12174848
     }
   },
   "datum": "2026-12-06",
   "kanal": "test",
   "neu": [
-    "Rechnung: Arbeitsrapporte hinzufügen und separat drucken"
+    "Kunden: Briefkopf selber eingeben"
   ],
-  "version": "3.15.3"
+  "version": "3.15.4"
 }
