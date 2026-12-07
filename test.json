@@ -1,25 +1,25 @@
 {
   "dateien": {
     "darwin-amd64": {
-      "url": "3.15.4/srental3-darwin-amd64",
-      "sha256": "c22c161894e484e92c781684ee3bf667d84cefc8224f82ce7b94a57b538ab432",
+      "url": "3.15.5/srental3-darwin-amd64",
+      "sha256": "fe6cccc979902dcb7b49bbe7af870a926d1079713ed835c77d48ee981902f0a4",
       "groesse": 12047216
     },
     "darwin-arm64": {
-      "url": "3.15.4/srental3-darwin-arm64",
-      "sha256": "026b29db2b27f7785e00dd4e336053f01b2ad5d92aa939e08810ff0667ff4937",
+      "url": "3.15.5/srental3-darwin-arm64",
+      "sha256": "3bcda26fa24461840f8a0576ee7e11a62d5325cd84c65c11be8239320734648e",
       "groesse": 11406434
     },
     "windows-amd64": {
-      "url": "3.15.4/srental3-windows-amd64.exe",
-      "sha256": "acfff82d8dbb931c8f48fa0808fb6687991a1d8a62d2d00ef6bb92a8ba6eebfc",
-      "groesse": 12174848
+      "url": "3.15.5/srental3-windows-amd64.exe",
+      "sha256": "1c8c69d369fae8c75c900196ea0a81c00eeeb2c5d02fa72fa7bffd91c75173f8",
+      "groesse": 12177408
     }
   },
-  "datum": "2026-12-06",
+  "datum": "2026-12-07",
   "kanal": "test",
   "neu": [
-    "Kunden: Briefkopf selber eingeben"
+    "Rechnungen nach Kunde filtern"
   ],
-  "version": "3.15.4"
+  "version": "3.15.5"
 }
