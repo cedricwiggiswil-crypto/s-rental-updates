@@ -1,25 +1,25 @@
 {
   "dateien": {
     "darwin-amd64": {
-      "url": "3.15.5/srental3-darwin-amd64",
-      "sha256": "fe6cccc979902dcb7b49bbe7af870a926d1079713ed835c77d48ee981902f0a4",
+      "url": "3.15.6/srental3-darwin-amd64",
+      "sha256": "3ec42ae70935d97a07f95a91e1f053b8f6c50266c8194fae10fc8e9587c16016",
       "groesse": 12047216
     },
     "darwin-arm64": {
-      "url": "3.15.5/srental3-darwin-arm64",
-      "sha256": "3bcda26fa24461840f8a0576ee7e11a62d5325cd84c65c11be8239320734648e",
+      "url": "3.15.6/srental3-darwin-arm64",
+      "sha256": "bcc6f418784323ca5a302889e122f5ecdb682b02efbebce32fc22e0922e7a4ad",
       "groesse": 11406434
     },
     "windows-amd64": {
-      "url": "3.15.5/srental3-windows-amd64.exe",
-      "sha256": "1c8c69d369fae8c75c900196ea0a81c00eeeb2c5d02fa72fa7bffd91c75173f8",
-      "groesse": 12177408
+      "url": "3.15.6/srental3-windows-amd64.exe",
+      "sha256": "d8c8018ebb1c10547fc1dcf14c1fe4b2f58fd59bc21efd7aefe9527a786e6b84",
+      "groesse": 12153856
     }
   },
   "datum": "2026-12-07",
   "kanal": "test",
   "neu": [
-    "Rechnungen nach Kunde filtern"
+    "Windows: weniger Fehlalarme bei Virenprogrammen"
   ],
-  "version": "3.15.5"
+  "version": "3.15.6"
 }
