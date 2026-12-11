@@ -1,26 +1,27 @@
 {
   "dateien": {
     "darwin-amd64": {
-      "url": "3.15.7/srental3-darwin-amd64",
-      "sha256": "db648cdbf873c33b1e68e3c098d7ad056a4a050f1a04d0848f6f693e49de6f13",
-      "groesse": 12059520
+      "url": "3.15.8/srental3-darwin-amd64",
+      "sha256": "aa6624a8e953eb128ef609ce202a3bd411c1a2164a71f0cdb573d9e37071e92e",
+      "groesse": 12071840
     },
     "darwin-arm64": {
-      "url": "3.15.7/srental3-darwin-arm64",
-      "sha256": "fbb7c2ac06d3bf17aab0465e5df4fe36071646f8d9bb962ccccbdbf1c96a7dc3",
-      "groesse": 11422962
+      "url": "3.15.8/srental3-darwin-arm64",
+      "sha256": "03545b486aa950c2027f59551da05e7e262ecfd9d962f6a9b7c70fe1a4c72a51",
+      "groesse": 11422994
     },
     "windows-amd64": {
-      "url": "3.15.7/srental3-windows-amd64.exe",
-      "sha256": "b9845f38c7544b225a93829d4e9f80cc03483339537a59ef8c6c5b8ada99d59c",
-      "groesse": 12164608
+      "url": "3.15.8/srental3-windows-amd64.exe",
+      "sha256": "52f0be155a458b992cc0356351106e5e2cd183be4515203f2722e74c229101b6",
+      "groesse": 12178432
     }
   },
-  "datum": "2026-12-07",
+  "datum": "2026-12-11",
   "kanal": "test",
   "neu": [
+    "Rechnung bar bezahlt mit Quittung",
     "Rechnungen nach Maschine und Jahr filtern",
     "Windows: weniger Fehlalarme bei Virenprogrammen"
   ],
-  "version": "3.15.7"
+  "version": "3.15.8"
 }
