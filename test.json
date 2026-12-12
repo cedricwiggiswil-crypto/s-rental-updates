@@ -1,28 +1,29 @@
 {
   "dateien": {
     "darwin-amd64": {
-      "url": "3.15.9/srental3-darwin-amd64",
-      "sha256": "5e1a5b1eb96440106b161bdf757aae2e257fe6f114970d074e08f67be937dec3",
-      "groesse": 12092416
+      "url": "3.15.10/srental3-darwin-amd64",
+      "sha256": "2946a4aedf37398d5259ee35664a8301b85ffdcf5c4c71ea5f3372693cddd740",
+      "groesse": 12096640
     },
     "darwin-arm64": {
-      "url": "3.15.9/srental3-darwin-arm64",
-      "sha256": "9cf9ed1bccd45b1a3635c99921d62a18bea4b3ae013fb2d69c6c5d11a2964b63",
-      "groesse": 11439602
+      "url": "3.15.10/srental3-darwin-arm64",
+      "sha256": "0e1016b259650769df73fc5dde60fd26444c3f931f788622291c3984d5e68d2a",
+      "groesse": 11439746
     },
     "windows-amd64": {
-      "url": "3.15.9/srental3-windows-amd64.exe",
-      "sha256": "5b834405e61d31bf15e80608236ee251ca73dd2dd10435fa36c0a28072895a9b",
-      "groesse": 12194816
+      "url": "3.15.10/srental3-windows-amd64.exe",
+      "sha256": "619b9c0c069c3d3e45ae9a26ad0b4174cba6bd527ba807f5bf9fd83d60dff4af",
+      "groesse": 12201984
     }
   },
   "datum": "2026-12-12",
   "kanal": "test",
   "neu": [
+    "Jahresübersicht passt sich bearbeiteten Rechnungen an",
     "Rechnung bearbeiten: Positionen ändern, entfernen, hinzufügen",
     "Rechnung bar bezahlt mit Quittung",
     "Rechnungen nach Maschine und Jahr filtern",
     "Windows: weniger Fehlalarme bei Virenprogrammen"
   ],
-  "version": "3.15.9"
+  "version": "3.15.10"
 }
